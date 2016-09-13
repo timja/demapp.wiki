@@ -49,6 +49,7 @@ In order to use geoserver and postgis together you need to link them up.
   - Namespace: 'http://demapp.com:8080'
   - Tick default workspace
 4. Click 'stores'
+  - Add new store
 5. Click 'PostGIS'
 6. Fill out fields
   - Name: demapp

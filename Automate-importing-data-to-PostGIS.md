@@ -39,6 +39,23 @@ Run:
 shp2pgsql -s SRID <filepath> \
         | psql -d gis > /tmp/import1.log 2>/tmp/import1.err
 ```
+### Setting up a datastore and workspace:
+In order to use geoserver and postgis together you need to link them up.
+
+1. Click 'workspaces'
+2. Add new workspace
+3. Fill out fields:
+  - Name: 'demapp' 
+  - Namespace: 'http://demapp.com:8080'
+  - Tick default workspace
+4. Click 'stores'
+5. Click 'PostGIS'
+6. Fill out fields
+  - Name: demapp
+  - Host: geoserver
+  - Database: gis
+  - User: docker
+  - Password: docker
 
 ### Adding layer into Geoserver:
 1. Go to layers

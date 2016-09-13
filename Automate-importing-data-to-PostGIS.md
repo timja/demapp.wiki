@@ -23,7 +23,8 @@ Geoserver will bring up the postgis container
 `cd docker-geoserver && ./run.sh`
 
 ### Running the application: 
-?
+
+`cd map-demo && sbt`
 
 ### Accessing Geoserver
 

@@ -24,7 +24,7 @@ Geoserver will bring up the postgis container
 
 ### Running the application: 
 
-`cd map-demo && sbt`
+`cd map-demo && sbt run`
 
 ### Accessing Geoserver
 

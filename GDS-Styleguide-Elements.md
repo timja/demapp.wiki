@@ -13,6 +13,8 @@ http://govuk-elements.herokuapp.com/data/
 
 http://govuk-elements.herokuapp.com/colour/
 
+## Copied from ODP:
+
 All public facing digital services must use GOV.UK styles in order to pass the [digital service standard](https://www.gov.uk/service-manual/service-standard/make-the-user-experience-consistent-with-govuk) and go live. The styles are a living design and are being continually updated to improve user experience.
 
 GDS has provided a number of repositories/tools to help designers and developers use the GOV.UK styles and assets in their projects. Using these will allow you to include the CSS, fonts, images, Javascript and layout templates in a way that will make updating them easier and allow you to bring design elements created for other projects into your own.

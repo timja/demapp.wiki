@@ -53,7 +53,7 @@ In order to use geoserver and postgis together you need to link them up.
 5. Click 'PostGIS'
 6. Fill out fields
   - Name: demapp
-  - Host: geoserver
+  - Host: postgis
   - Database: gis
   - User: docker
   - Password: docker

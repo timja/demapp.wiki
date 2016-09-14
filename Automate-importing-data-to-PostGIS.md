@@ -15,12 +15,11 @@ Place it in `docker-postgis/resources/data` and unzip it
 
 ### Build the docker containers:
 
-`cd docker-postgis && ./build.sh`
-`cd docker-geoserver && ./build.sh`
+`docker-compose build`
 
 ### Running the docker containers:
-Geoserver will bring up the postgis container
-`cd docker-geoserver && ./run.sh`
+
+`docker-compose up`
 
 ### Running the application: 
 

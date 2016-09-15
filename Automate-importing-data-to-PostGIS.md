@@ -14,7 +14,7 @@ Currently data can be fetched from the hub:
 * [Westminster](https://hub.kainos.com/f/9c256?)
 * [Population and postcodes](https://hub.kainos.com/f/9c2e6?)
 
-Place them in `docker-postgis/resources/data` and unzip them.
+Create a folder `docker-postgis/resources/data` if it doesn't exist and unzip them into it.
 
 ### Build the docker containers:
 

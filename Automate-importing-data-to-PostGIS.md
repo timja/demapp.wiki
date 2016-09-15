@@ -10,8 +10,11 @@
 
 ### Fetch data
 Data isn't stored in this repo due to its size
-Currently data can be fetched from the [hub](https://hub.kainos.com/f/9c256?)
-Place it in `docker-postgis/resources/data` and unzip it
+Currently data can be fetched from the hub:
+* [Westminster](https://hub.kainos.com/f/9c256?)
+* [Population and postcodes](https://hub.kainos.com/f/9c2e6?)
+
+Place them in `docker-postgis/resources/data` and unzip them.
 
 ### Build the docker containers:
 

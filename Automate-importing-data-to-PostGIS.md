@@ -34,8 +34,8 @@ Run the `docker-geoserver/resources/file-cache/build.sh` script to cache the bui
 ### Accessing Geoserver
 
 [Geoserver](http://localhost:8080/geoserver/)
-Username: admin
-Password: geoserver
+* Username: admin
+* Password: geoserver
 
 ### Importing shape file into PostGIS:
 

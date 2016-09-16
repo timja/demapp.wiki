@@ -13,6 +13,7 @@ Data isn't stored in this repo due to its size
 Currently data can be fetched from the hub:
 * [Westminster](https://hub.kainos.com/f/9c256?)
 * [Population and postcodes](https://hub.kainos.com/f/9c2e6?)
+* [Wards](https://hub.kainos.com/f/9c337?)
 
 Create a folder `docker-postgis/resources/data` if it doesn't exist and unzip them into it.
 

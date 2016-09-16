@@ -18,7 +18,8 @@ Currently data can be fetched from the hub:
 Create a folder `docker-postgis/resources/data` if it doesn't exist and unzip them into it.
 
 ### First time:
-Run the `docker-geoserver/resources/file-cache/build.sh` script to cache the build dependencies locally.
+Run the `docker-geoserver/resources/file-cache/build.sh` script to cache the build dependencies locally.   
+Note this depends on having `wget` installed. If on a mac then you can `brew install wget`.
 
 ### Build the docker containers:
 
